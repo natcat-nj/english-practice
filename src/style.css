@@ -1,0 +1,212 @@
+:root {
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --text: black;
+  --muted: #64748b;
+  --border: #cbd5e1;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --chip-bg: #eff6ff;
+  --chip-border: #93c5fd;
+  --ok-bg: #dcfce7;
+  --ok-border: #16a34a;
+  --ok-text:black;
+  --ng-bg: #fee2e2;
+  --ng-border: red;
+  --ng-text: black;
+  font-family: system-ui, -apple-system, "Yu Gothic", sans-serif;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+#app {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 16px 56px;
+  text-align: left;
+  min-height: 100svh;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+}
+
+.toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.toc-btn {
+  border: 1px solid var(--border);
+  background: #f8fafc;
+  color: var(--text);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.toc-btn:hover {
+  border-color: var(--primary);
+}
+
+.toc-btn.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.toc-btn.solved::after {
+  content: " ✓";
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.jp {
+  margin: 0 0 12px;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.frame {
+  padding: 12px 14px;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  background: #f8fafc;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.zone {
+  min-height: 70px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  background: #fff;
+}
+
+.zone.bank {
+  border-style: solid;
+  border-width: 1px;
+  background: #f1f5f9;
+}
+
+.zone.ok {
+  border-color: var(--ok-border);
+  background: var(--ok-bg);
+}
+
+.zone.ng {
+  border-color: var(--ng-border);
+  background: var(--ng-bg);
+}
+
+.placeholder {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.chip {
+  border: 1px solid var(--chip-border);
+  background: var(--chip-bg);
+  color: var(--text);
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.chip:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  border-radius: 10px;
+  padding: 9px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #f8fafc;
+}
+
+.btn.primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background: var(--primary-hover);
+}
+
+.feedback {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  display: none;
+}
+
+.feedback.show {
+  display: block;
+}
+
+.feedback.ok {
+  background: var(--ok-bg);
+  border: 1px solid var(--ok-border);
+  color: var(--ok-text);
+}
+
+.feedback.ng {
+  background: var(--ng-bg);
+  border: 1px solid var(--ng-border);
+  color: var(--ng-text);
+}

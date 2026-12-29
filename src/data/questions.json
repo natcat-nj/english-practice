@@ -1,0 +1,132 @@
+[
+  {
+    "type": "order",
+    "id": "f-p12-1",
+    "page": 12,
+    "jp": "実は今、私は学生です。",
+    "prefix": "actually",
+    "words": ["I", "am", "a", "student"],
+    "suffix": "now."
+  },
+  {
+    "type": "order",
+    "id": "f-p12-2",
+    "page": 12,
+    "jp": "彼女は毎朝コーヒーを飲みます。",
+    "words": ["She", "drinks", "coffee", "every", "morning"],
+    "suffix": ".",
+    "note": "p.12 2問目解説"
+  },
+  {
+    "type": "order",
+    "id": "f-p15-1",
+    "page": 15,
+    "jp": "駅まで歩いてどれくらいかかりますか？",
+    "prefix": "How long",
+    "words": ["does", "it", "take", "to", "walk"],
+    "suffix": "to the station?",
+    "note": "p.15 take + 人/時間 + to不定詞"
+  },
+  {
+    "type": "order",
+    "id": "f-p21-1",
+    "page": 21,
+    "jp": "昨日買った本はとても面白かった。",
+    "prefix": "The book",
+    "words": ["I", "bought", "yesterday", "was", "very", "interesting"],
+    "suffix": ".",
+    "note": "p.21 関係代名詞の省略"
+  },
+  {
+    "type": "order",
+    "id": "f-p34-1",
+    "page": 34,
+    "jp": "雨が降ったら家にいるつもりだ。",
+    "prefix": "I'll",
+    "words": ["stay", "home", "if", "it", "rains"],
+    "suffix": ".",
+    "note": "p.34 時・条件の副詞節は現在形"
+  },
+  {
+    "type": "order",
+    "id": "f-p35-1",
+    "page": 35,
+    "jp": "会議が始まる前に資料を確認してください。",
+    "prefix": "Please",
+    "words": ["check", "the", "materials", "before", "the", "meeting"],
+    "suffix": "starts.",
+    "note": "p.35 命令文"
+  },
+  {
+    "type": "order",
+    "id": "f-p35-2",
+    "page": 35,
+    "jp": "彼は来月そのプロジェクトを引き継ぎます。",
+    "prefix": "He",
+    "words": ["will", "take", "over", "the", "project"],
+    "suffix": "next month.",
+    "note": "p.35 take over = 引き継ぐ"
+  },
+  {
+    "type": "order",
+    "id": "f-p36-1",
+    "page": 36,
+    "jp": "その報告書は金曜までに提出する必要がある。",
+    "prefix": "The",
+    "words": ["report", "must", "be", "submitted", "by"],
+    "suffix": "Friday.",
+    "note": "p.36 受動態の助動詞"
+  },
+  {
+    "type": "order",
+    "id": "f-p37-1",
+    "page": 37,
+    "jp": "電車が遅れたので会議に遅刻した。",
+    "prefix": "I",
+    "words": ["was", "late", "for", "the", "meeting"],
+    "suffix": "because the train was delayed.",
+    "note": "p.37 be late for"
+  },
+  {
+    "type": "order",
+    "id": "f-p38-1",
+    "page": 38,
+    "jp": "彼女は英語を流暢に話すことができる。",
+    "prefix": "She",
+    "words": ["can", "speak", "English", "very", "fluently"],
+    "suffix": ".",
+    "note": "p.38 副詞の位置"
+  },
+  {
+    "type": "order",
+    "id": "f-p39-1",
+    "page": 39,
+    "jp": "私たちは新しいシステムをテスト中だ。",
+    "prefix": "We",
+    "words": ["are", "currently", "testing", "the", "new"],
+    "suffix": "system.",
+    "note": "p.39 現在進行形"
+  },
+  {
+    "type": "choice",
+    "id": "t-p101-1",
+    "part": "Part 5",
+    "page": 101,
+    "jp": "マーケティング部長は来週の会議を延期した。",
+    "sentence": "The marketing director _____ next week's meeting.",
+    "choices": ["postpone", "postponed", "postponing", "postponement"],
+    "answerIndex": 1,
+    "note": "主語＋述語動詞の過去形が必要。"
+  },
+  {
+    "type": "choice",
+    "id": "t-p101-2",
+    "part": "Part 5",
+    "page": 101,
+    "jp": "応募者は期限前に履歴書を送付しなければならない。",
+    "sentence": "Applicants must submit their resumes _____ the deadline.",
+    "choices": ["before", "until", "during", "while"],
+    "answerIndex": 0,
+    "note": "時点を表す名詞句の前には前置詞 before。"
+  }
+]
