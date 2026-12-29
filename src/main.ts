@@ -237,7 +237,6 @@ function renderToc(): void {
   const entries = getPageEntries();
 
   tocEl.innerHTML = '';
-  let activeBtn: HTMLButtonElement | null = null;
 
   entries.forEach((entry) => {
     const btn = document.createElement('button');
@@ -245,7 +244,6 @@ function renderToc(): void {
     btn.className = 'toc-btn';
     if (entry.group === currentGroup && entry.page === currentPage) {
       btn.classList.add('active');
-      activeBtn = btn;
     }
     if (entry.questionIds.every((id) => solvedIds.has(id))) btn.classList.add('solved');
     btn.textContent = entry.group === 'choice' ? `t p.${entry.page}` : `f p.${entry.page}`;
@@ -253,11 +251,9 @@ function renderToc(): void {
     tocEl.appendChild(btn);
   });
 
-  tocEl.querySelector<HTMLButtonElement>('button.active')?.scrollIntoView({
-    behavior: 'smooth',
-    inline: 'center',
-    block: 'nearest',
-  });
+  tocEl
+    .querySelector<HTMLButtonElement>('.toc-btn.active')
+    ?.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
 }
 
 function setupQuestion(index: number): void {
